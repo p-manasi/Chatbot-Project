@@ -1,0 +1,93 @@
+[
+  ["hello", "Hi! I'm CampusGuide. I can help with academics, placements, internships, projects, and resumes."],
+  ["hi", "Hello! What would you like help with today?"],
+  ["hey", "Hey there! Ask me about academics, placements, internships, resumes, or projects."],
+  ["good morning", "Good morning! How can I help with your studies or career prep today?"],
+  ["is anyone there", "Yes, I'm here! What do you need help with?"],
+
+  ["what can you do", "I can answer common questions about academics, internships, placements, resumes, and project preparation."],
+  ["what do you know", "I can help with placements, internships, resumes, projects, exams, interviews, and skill-building."],
+  ["help", "I can guide you on placements, internships, resumes, projects, exams, interviews, and skills. What would you like to know?"],
+  ["what is the purpose of this app", "CampusGuide helps college students get quick guidance on academics, placements, internships, resumes, and projects from one simple chat interface."],
+  ["what is this app for", "This app is a student-support chatbot. It provides focused guidance for college, career preparation, and project work."],
+  ["why was this app made", "CampusGuide was made to give students a convenient starting point for common academic and career questions."],
+
+  ["how can I prepare for placements", "Start with one programming language, practice data structures regularly, build two strong projects, and prepare a one-page resume."],
+  ["placement tips", "Maintain a project portfolio, revise core subjects, practice aptitude questions, and prepare a short introduction about yourself."],
+  ["how do I get placed", "Focus on strong fundamentals, consistent coding practice, a clean resume, and mock interviews closer to placement season."],
+  ["placement preparation strategy", "Build a 3-month plan: revise DSA, complete two projects, practice aptitude and communication, then start applying."],
+  ["what companies look for in placements", "Companies usually look for problem-solving skills, relevant projects, clear communication, and a good understanding of your resume content."],
+  ["when should I start placement preparation", "Start at least 6 months before placement season so you have time for DSA, projects, and mock interviews."],
+
+  ["how do I find an internship", "Create a clear resume, maintain GitHub projects, apply early on trusted job portals, and personalise each application."],
+  ["internships", "For internships, focus on a clear resume, two or three finished projects, an updated GitHub profile, and early applications."],
+  ["okay internships", "For internships, start by choosing a role you want, improving one relevant skill, building projects, and applying with a tailored resume."],
+  ["tell me about internships", "Internships give you practical experience. Look for roles related to your skills, apply early, and use your projects to show what you can build."],
+  ["internship tips", "Apply consistently, tailor your resume, keep GitHub updated, write concise application messages, and prepare to explain your projects."],
+  ["where can I apply for internships", "Try LinkedIn, Internshala, company career pages, and campus placement cells. Apply early since good roles fill quickly."],
+  ["how do I get a remote internship", "Look for remote-friendly companies, show project work publicly on GitHub, and highlight self-driven learning in your application."],
+  ["do internships pay", "Many internships are paid, especially at established companies, but some are unpaid or credit-based. Check listings carefully before applying."],
+
+  ["how should I write my resume", "Keep it to one page, use action verbs, add measurable outcomes, list relevant skills, and include your best projects with links."],
+  ["what should my resume look like", "Keep it to one page, use action verbs, add measurable outcomes, list relevant skills, and include your best projects with links."],
+  ["tips for resume writing", "Keep it to one page, use action verbs, add measurable outcomes, list relevant skills, and include your best projects with links."],
+  ["how do I make a good resume", "Keep it to one page, use action verbs, add measurable outcomes, list relevant skills, and include your best projects with links."],
+  ["resume format", "Use a clean single-column layout, clear section headings, consistent fonts, and keep it to one page for freshers."],
+  ["what should I put on my resume", "Include education, technical skills, 2-3 strong projects, internships if any, and relevant certifications."],
+  ["resume mistakes to avoid", "Avoid spelling errors, generic objective statements, irrelevant details, and resumes longer than one page for freshers."],
+
+  ["what should I include in my project", "Explain the problem, users, features, technology stack, screenshots, installation steps, and future improvements."],
+  ["how do I choose a final year project", "Choose a problem you understand, keep the first version small, use a clear technology stack, and build features in weekly milestones."],
+  ["project ideas", "Pick a problem you personally face, scope it small first, then add features incrementally as you have time."],
+  ["how do I make my project stand out", "Add a clear README, live demo link, clean UI, and one or two features that go beyond a basic tutorial version."],
+  ["what tech stack should I use for my project", "Choose tools you're comfortable debugging quickly. For web apps, Flask or Django with a simple frontend works well for beginners."],
+  ["how long should a project take", "A solid project can be built in 3-7 days if scoped correctly. Don't try to build everything at once."],
+
+  ["how can I improve my attendance", "Plan your weekly schedule, set reminders, identify difficult subjects, and attend consistently rather than trying to recover everything later."],
+  ["how do I prepare for exams", "Break the syllabus into small topics, practise past questions, revise actively, and leave time for one final review."],
+  ["exam tips", "Start revision early, focus on high-weightage topics first, solve previous years' papers, and avoid last-minute cramming."],
+  ["how do I manage semester exams", "Create a topic-wise revision timetable, prioritise weaker subjects, and revise using active recall instead of just rereading notes."],
+  ["how do I stay consistent in studies", "Set small daily goals, study at a fixed time each day, and review what you covered at the end of the week."],
+
+  ["what skills should a python developer learn", "Learn Python fundamentals, Git and GitHub, SQL, Flask or Django, APIs, debugging, and basic data structures."],
+  ["what skills are in demand", "Python, SQL, Git, basic cloud concepts, and one web framework are widely useful across tech roles right now."],
+  ["what should I learn in first year", "Focus on programming fundamentals, basic data structures, and get comfortable with Git before jumping into frameworks."],
+  ["how do I improve my coding skills", "Practice consistently on platforms like LeetCode or HackerRank, read others' code, and build small projects regularly."],
+  ["which programming language should I learn first", "Python is a good first language for its readability. Focus on fundamentals before moving to frameworks or other languages."],
+
+  ["how do I prepare for interviews", "Practice explaining your projects clearly, revise core subjects, prepare answers for common HR questions, and do a few mock interviews."],
+  ["interview tips", "Research the company beforehand, be ready to explain your resume and projects in detail, and practice both technical and behavioural questions."],
+  ["technical interview preparation", "Revise data structures and algorithms, practice explaining your thought process out loud, and review your own project code before the interview."],
+  ["how do I answer tell me about yourself", "Keep it under a minute: mention your background, key skills, one or two achievements, and what you're looking for."],
+  ["common interview questions", "Expect questions about your projects, strengths and weaknesses, why you want the role, and basic technical fundamentals."],
+
+  ["how do I build a good github profile", "Pin your best repositories, write clear READMEs, commit regularly, and keep project descriptions concise and specific."],
+  ["github tips", "Use meaningful commit messages, keep repositories organised, add READMEs with setup instructions, and showcase 3-4 solid projects."],
+  ["how do I make my portfolio better", "Showcase 2-3 well-documented projects with live demos, clear write-ups, and links to your GitHub and resume."],
+
+  ["which certifications are worth doing", "Certifications in cloud platforms, Python, or SQL from recognised providers can add value, but strong projects matter more for freshers."],
+  ["should I do certifications", "Certifications can help, but they work best alongside projects, not as a replacement for practical skills."],
+
+  ["how do I network for jobs", "Connect with alumni and professionals on LinkedIn, engage genuinely with their posts, and don't hesitate to ask for guidance politely."],
+  ["how do I use linkedin effectively", "Keep your profile updated, post about your projects, connect with people in your target field, and engage consistently rather than just applying silently."],
+
+  ["how do I manage time between studies and projects", "Block fixed hours weekly for projects, treat them like a course commitment, and avoid trying to do everything in the last month."],
+  ["how do I balance college and skill building", "Dedicate a few consistent hours each week to skill-building rather than cramming everything before placements start."],
+
+  ["thank you", "You're welcome! Good luck with your studies and projects."],
+  ["thanks", "Happy to help! Feel free to ask anything else."],
+  ["that was helpful", "Glad it helped! Ask me anything else about academics, placements, or projects."],
+  ["bye", "Goodbye! Come back whenever you need guidance."],
+  ["see you", "See you! Good luck with everything."],
+
+  ["who are you", "I'm CampusGuide, a student-support chatbot built with Python, Flask, and ChatterBot."],
+  ["what are you built with", "I'm built using Python, Flask, Flask-SQLAlchemy, and ChatterBot for natural language responses."],
+
+  ["what are the things i should add in the resume to get placed", "Include education, technical skills, 2-3 strong projects, internships if any, and relevant certifications. Keep it to one page with measurable outcomes."],
+  ["important things before attending placements", "Revise your core subjects, be ready to explain every project on your resume, practice common HR questions, and carry extra resume copies."],
+  ["what should I do before placements", "Revise your core subjects, be ready to explain every project on your resume, practice common HR questions, and carry extra resume copies."],
+  ["how do I get placed easily", "Focus on strong fundamentals, consistent coding practice, a clean resume, and mock interviews closer to placement season."],
+  ["what should I focus on for placements", "Focus on strong fundamentals, consistent coding practice, a clean resume, and mock interviews closer to placement season."],
+  ["placement tricks", "Practice explaining your projects clearly, revise core subjects, prepare answers for common HR questions, and do a few mock interviews."],
+  ["how to crack placements", "Build 2-3 strong projects, revise data structures regularly, prepare a clean one-page resume, and practice mock interviews before placement season."]
+]

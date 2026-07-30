@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CampusGuide | Student Support Chatbot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="intro-panel">
+      <p class="eyebrow">STUDENT SUPPORT</p>
+      <h1>Campus<span>Guide</span></h1>
+      <p class="intro-copy">A focused chatbot for the questions that matter during college: academics, placements, internships, projects, and resumes.</p>
+      <div class="feature-list">
+        <div><span>01</span> Domain-trained answers</div>
+        <div><span>02</span> Saved conversation history</div>
+        <div><span>03</span> Feedback-driven improvement</div>
+      </div>
+    </section>
+
+    <section class="chat-panel" aria-label="CampusGuide chat">
+      <header class="chat-header">
+        <div><div class="status-dot"></div><strong>CampusGuide</strong><small>Online · Student support assistant</small></div>
+        <button id="clear-button" class="text-button" type="button">Clear chat</button>
+      </header>
+      <div id="messages" class="messages" aria-live="polite"></div>
+      <div class="quick-questions" aria-label="Suggested questions">
+        <button type="button" data-question="How can I prepare for placements?">Placement tips</button>
+        <button type="button" data-question="How do I find an internship?">Find internships</button>
+        <button type="button" data-question="How should I write my resume?">Resume help</button>
+        <button type="button" data-question="How do I choose a final year project?">Project ideas</button>
+      </div>
+      <form id="chat-form" class="chat-form">
+        <label class="sr-only" for="message-input">Your message</label>
+        <input id="message-input" maxlength="400" autocomplete="off" placeholder="Ask a question…" required>
+        <button type="submit" aria-label="Send message">Send <span>↗</span></button>
+      </form>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>
